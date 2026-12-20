@@ -8,7 +8,7 @@ class CalculatriceTest {
     @Test
     void testAdditionner() {
         Calculatrice calculatrice = new Calculatrice();
-        assertEquals(99, calculatrice.additionner(4, 6));
+        assertEquals(10, calculatrice.additionner(4, 6));
     }
 
     @Test
